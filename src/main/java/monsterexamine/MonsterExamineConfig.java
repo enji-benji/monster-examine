@@ -1,11 +1,11 @@
-package com.example;
+package monsterexamine;
 
 import net.runelite.client.config.Config;
 import net.runelite.client.config.ConfigGroup;
 import net.runelite.client.config.ConfigItem;
 
 @ConfigGroup("example")
-public interface ExampleConfig extends Config
+public interface MonsterExamineConfig extends Config
 {
 	@ConfigItem(
 		keyName = "greeting",
