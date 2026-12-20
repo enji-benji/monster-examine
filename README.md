@@ -1,2 +1,2 @@
-# Example
-An example greeter plugin
+# Monster Examine
+A plugin that gives you information about any monster in Gielinor.
